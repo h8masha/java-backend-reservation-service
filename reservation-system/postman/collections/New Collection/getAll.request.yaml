@@ -1,0 +1,5 @@
+$kind: http-request
+name: getAll
+url: http://localhost:8080/reservation
+method: GET
+order: 1783459801545

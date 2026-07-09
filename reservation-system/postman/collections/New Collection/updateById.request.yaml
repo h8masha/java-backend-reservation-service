@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/reservation/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\" : 1,\r
+
+    \    \"roomId\" : 1,\r
+
+    \    \"startDate\" : \"2026-08-07\",\r
+
+    \    \"endDate\" : \"2026-08-10\"\r
+
+    }"
+order: 3637963508331563

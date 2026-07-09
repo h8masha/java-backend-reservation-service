@@ -1,0 +1,9 @@
+$kind: http-request
+name: getById
+url: http://localhost:8080/reservation/1
+method: GET
+scripts:
+  - type: beforeRequest
+    code: ""
+    language: text/javascript
+order: 1351124334140625

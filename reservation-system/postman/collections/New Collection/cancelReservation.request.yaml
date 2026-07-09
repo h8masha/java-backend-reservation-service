@@ -1,0 +1,5 @@
+$kind: http-request
+name: cancelReservation
+url: http://localhost:8080/reservation/2/cancel
+method: DELETE
+order: 4085767705056016

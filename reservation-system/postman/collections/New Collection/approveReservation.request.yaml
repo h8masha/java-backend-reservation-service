@@ -1,0 +1,9 @@
+$kind: http-request
+name: approveReservation
+description: ""
+url: http://localhost:8080/reservation/11/approve
+method: POST
+body:
+  type: json
+  content: ""
+order: 4176987235089617

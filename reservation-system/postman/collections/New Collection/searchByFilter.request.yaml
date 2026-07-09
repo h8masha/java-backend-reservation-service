@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost/reservation?userId=1&roomId=1&pageSize=5&PageNumber=0
+method: GET
+queryParams:
+  userId: "1"
+  roomId: "1"
+  pageSize: "5"
+  PageNumber: "0"
+order: 4250205502685994
